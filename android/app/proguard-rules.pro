@@ -1,5 +1,6 @@
 # Keep JavascriptInterface bridge methods intact during R8/ProGuard minification
 -keepattributes JavascriptInterface
+-keep class ma.vortex.assistant.VortexBridge
 -keepclassmembers class ma.vortex.assistant.VortexBridge {
     @android.webkit.JavascriptInterface <methods>;
 }

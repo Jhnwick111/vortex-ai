@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VORTEX" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/vortex_obsidian</item>
+        <item name="android:statusBarColor">@color/vortex_obsidian</item>
+        <item name="android:navigationBarColor">@color/vortex_obsidian</item>
+        <item name="colorPrimary">@color/vortex_gold</item>
+        <item name="colorAccent">@color/vortex_gold_bright</item>
+    </style>
+</resources>

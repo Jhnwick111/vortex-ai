@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vortex_obsidian">#06070A</color>
+    <color name="vortex_surface">#0D0F14</color>
+    <color name="vortex_gold">#D4AF37</color>
+    <color name="vortex_gold_bright">#E7C86B</color>
+</resources>

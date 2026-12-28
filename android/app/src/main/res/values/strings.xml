@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VORTEX</string>
+    <string name="accessibility_desc">VORTEX Accessibility Helper performs only user-requested actions such as Back, Home, and opening the notification shade.</string>
+</resources>

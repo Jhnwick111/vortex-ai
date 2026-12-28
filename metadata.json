@@ -1,0 +1,6 @@
+{
+  "name": "VORTEX",
+  "description": "VORTEX – Intelligence Beyond Limits. Advanced Moroccan personal AI assistant fluent in Darija, Arabic, French, and English with voice interaction and native Android device-control bridge.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
